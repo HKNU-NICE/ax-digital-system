@@ -58,6 +58,12 @@
     <div class="weeks" id="weeks"></div>
   </section>
   <section class="step">
+    <div class="step-head"><span class="step-no">★</span><h2>최종 프로젝트 제출 · 자동 채점</h2></div>
+    <p class="lead">ALU + 제어 FSM 의 alu_ctrl.vhd · alu_top.vhd 를 조 단위로 올리면 GHDL 로 바로 채점합니다.
+      미리 채점은 몇 번이든, 최종 제출은 마감 전까지 — 조별 마지막 제출이 채점됩니다.</p>
+    <a class="btn btn-primary" href="final.html">최종 프로젝트 제출 →</a>
+  </section>
+  <section class="step">
     <div class="step-head"><span class="step-no">AI</span><h2>AI 학습법</h2></div>
     <p class="lead">설계는 내가 하고, AI 는 리뷰와 검증의 상대입니다. 주차별로 AI 를 쓰는 자리,
       VHDL 에서 AI 가 자주 틀리는 것, 판정의 근거, 리뷰 요청 프롬프트를 모아 두었습니다.</p>
@@ -83,7 +89,7 @@
     [12,"데이터패스와 메모리","레지스터 파일 · RAM · Lab 10","w12.html"],
     [13,"프로젝트 ① 설계","ALU + 제어 FSM 설계서","w13.html"],
     [14,"프로젝트 ② 검증","테스트벤치 · 보드 시연 준비","w14.html"],
-    [15,"발표 · 시연 · 마무리","팀 발표 · 한 학기 정리","w15.html"],
+    [15,"시연 · 마무리","보드 시연 · 최종 제출 · 한 학기 정리","w15.html"],
   ];
   const box = document.getElementById("weeks");
   box.innerHTML = WEEKS.map(([n,t,s,href]) => {

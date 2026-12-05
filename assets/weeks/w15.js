@@ -59,7 +59,7 @@ export const W = {
     head: "수업 전에 할 일",
     sub: "발표는 <b>10분</b>입니다. 짧으므로 무엇을 뺄지 먼저 정하세요.",
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "개념 확인", pts: "10점 · 자동채점", widget: "concept",
         blocks: [{ t: "p", html: "한 문항 2점입니다." }] },
       { no: 2, title: "발표 자료", pts: "12점", widget: "upload",

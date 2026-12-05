@@ -63,7 +63,7 @@ export const W = {
     head: "수업 전에 할 일",
     sub: "1~7주차를 스스로 점검합니다. 시험 범위는 여기까지입니다.",
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "복습 개념 확인", pts: "15점 · 자동채점", widget: "concept", blocks: [
         { t: "p", html: "일곱 주 동안 가장 자주 틀린 곳만 모았습니다. 한 문항 3점입니다." },
       ] },

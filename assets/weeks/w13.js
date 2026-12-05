@@ -61,7 +61,7 @@ export const W = {
     head: "수업 전에 할 일",
     sub: "팀이 모여 <b>state diagram 초안</b>을 그려 옵니다. 종이에 손으로 그린 것이면 충분합니다.",
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "개념 확인", pts: "10점 · 자동채점", widget: "concept",
         blocks: [{ t: "p", html: "프로젝트에 바로 쓰이는 것만 모았습니다. 한 문항 2점입니다." }] },
       { no: 2, title: "상태 목록 적기", pts: "12점", widget: "textArea",

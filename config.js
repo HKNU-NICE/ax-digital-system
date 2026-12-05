@@ -8,4 +8,6 @@ export const CONFIG = {
   SECRET:   "ax-ed4cf6ac853afdfc",         // Apps Script 쪽과 같은 값으로 맞출 것
   COURSE:   "AX 디지털시스템",
   TERM:     "2026-2",
+  LMS_URL:  "",                            // 강의 슬라이드를 올린 LMS 주소 (비워 두면 링크 없이 안내만)
+  FINAL_DEADLINE: "",                     // 최종 프로젝트 마감 (표시용). Apps Script 의 FINAL_DEADLINE 과 같게. 예: "2027-12-15T23:59:00+09:00"
 };

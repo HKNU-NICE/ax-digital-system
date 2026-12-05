@@ -73,7 +73,7 @@ export const W = {
       askPh: "예) '<=' 가 왜 대입이 아니라 전선이라고 하는지 잘 모르겠습니다.",
     },
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "개념 확인", pts: "15점 · 자동채점", widget: "concept",
         blocks: [{ t: "p", html: "슬라이드를 본 뒤 풀어 보세요. 한 문항 3점입니다." }, { t: "note", html: "<b>AI 는 개념 공부에만</b> 씁니다. 문항은 먼저 혼자 풀고, 채점한 뒤 틀린 개념을 AI 에게 물어보세요. AI 설명이 슬라이드와 다르면 질문 칸에 적어 오세요. 이번 주 실습·과제 코드는 AI 없이 씁니다." }] },
       { no: 2, title: "출력 미리 적어 보기", pts: "10점", widget: "predict", blocks: [

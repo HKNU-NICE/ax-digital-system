@@ -127,10 +127,12 @@ const WIDGET = {
 
   /* ---------- 강의 슬라이드 ---------- */
   deck(sec) {
+    /* 강의 슬라이드 · 나레이션은 LMS 에 탑재 — 이 사이트에서는 안내만 한다 */
+    const link = CONFIG.LMS_URL
+      ? ` <a class="btn btn-primary" href="${CONFIG.LMS_URL}" target="_blank" rel="noopener">LMS 열기 →</a>` : "";
     sec.insertAdjacentHTML("beforeend",
-      `<div id="deck"></div>
-       <p class="q-hint" style="margin-top:.6rem">슬라이드는 수업에서 쓰는 자료와 같습니다.
-       본 데까지 자동으로 기억되니 중간에 닫아도 이어서 볼 수 있습니다.</p>`);
+      `<div class="status show info">이번 주 강의 슬라이드(나레이션 포함)는 <b>LMS</b> 에 있습니다.
+       수업 전에 LMS 에서 W${String(W.no).padStart(2, "0")} 자료를 먼저 보고 오세요.${link}</div>`);
   },
 
   /* ---------- 개념 확인 (5문항) ---------- */

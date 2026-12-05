@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최종 프로젝트 제출 · 자동 채점</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.7rem}
+  .fbox{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:.8rem .9rem}
+  .fbox h3{font-size:.92rem;font-weight:600;margin:0 0 .45rem}
+  .mem{display:grid;grid-template-columns:8.5rem 1fr;gap:.45rem;margin-bottom:.45rem}
+  .mem input{width:100%;min-width:0}
+  .frow{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.4rem 0}
+  .frow label{font-size:.88rem}
+  .fname{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
+  .score{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.55rem;margin-top:.8rem}
+  .score div{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:.6rem .75rem}
+  .score dt{font-size:.78rem;color:var(--muted)}
+  .score dd{margin:.15rem 0 0;font-family:var(--f-mono);font-weight:600}
+  .warnline{color:var(--fail);font-size:.86rem;margin-top:.35rem}
+  input[type=file]{font:inherit;font-size:.85rem;max-width:100%}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">AX 디지털시스템<small>최종 프로젝트 · ALU + 제어 FSM</small></div>
+    <div class="spacer"></div>
+    <a class="btn" href="index.html">강의실</a>
+  </div>
+</header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">13 ~ 15주 · 조 단위 제출</div>
+  <h1>최종 프로젝트 제출 · 자동 채점</h1>
+  <p>alu_ctrl.vhd 와 alu_top.vhd 를 넣으면 제공 부품 · testbench 와 함께 GHDL 로 돌려 채점합니다.
+     공개 t0~t7 외에 비공개 검사도 함께 돕니다. 보고서와 보드 시연은 교수가 채점합니다.</p>
+  <p id="deadline"></p>
+</div></section>
+
+<main><div class="wrap">
+  <section class="step">
+    <div class="step-head"><span class="step-no">1</span><h2>팀 정보</h2></div>
+    <div class="fgrid">
+      <div class="fbox">
+        <h3>조 · 검증 방법</h3>
+        <div class="frow"><label for="team">조</label><select id="team"></select></div>
+        <div class="frow">
+          <label><input type="radio" name="method" value="ModelSim"> ① ModelSim</label>
+          <label><input type="radio" name="method" value="VWF"> ② Quartus VWF</label>
+        </div>
+      </div>
+      <div class="fbox">
+        <h3>팀원 (학번 · 이름)</h3>
+        <div id="members"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-no">2</span><h2>소스 두 개와 미리 채점</h2></div>
+    <p class="lead">제출 전에 몇 번이든 미리 채점해 볼 수 있습니다 (조당 한 시간 12번). 결과는 1~2분 뒤에 나옵니다.</p>
+    <div class="fgrid">
+      <div class="fbox"><h3>alu_ctrl.vhd</h3><input type="file" id="f-ctrl" accept=".vhd,.vhdl"><div class="fname" id="n-ctrl"></div></div>
+      <div class="fbox"><h3>alu_top.vhd</h3><input type="file" id="f-top" accept=".vhd,.vhdl"><div class="fname" id="n-top"></div><div class="warnline" id="w-top"></div></div>
+    </div>
+    <div class="frow"><button class="btn" id="b-run" type="button">미리 채점</button></div>
+    <div class="status" id="s-run"></div>
+    <dl class="score" id="sc-run"></dl>
+    <pre class="console" id="log-run" hidden></pre>
+  </section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-no">3</span><h2>보고서와 첨부</h2></div>
+    <div class="fgrid">
+      <div class="fbox"><h3>최종 보고서 PDF (필수)</h3><input type="file" id="f-rep" accept="application/pdf"><div class="fname" id="n-rep"></div></div>
+      <div class="fbox"><h3>검증 캡처 · .vwf (선택, 여러 개)</h3><input type="file" id="f-etc" multiple accept="image/*,.vwf"><div class="fname" id="n-etc"></div></div>
+      <div class="fbox"><h3>시연 영상 링크 (선택)</h3><input type="text" id="video" placeholder="https://" style="width:100%"></div>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-no">4</span><h2>최종 제출</h2></div>
+    <p class="lead">마감 전까지 다시 낼 수 있고, 조별로 <b>마지막 제출</b>이 채점됩니다. 제출한 코드는 그 자리에서 자동 채점되어 기록됩니다.
+      마감이 지나면 제출 버튼이 막힙니다 (지각 제출 불가).</p>
+    <label class="frow"><input type="checkbox" id="agree"> 이 코드는 우리 조가 직접 작성했고, AI 는 리뷰 · 검증에만 썼습니다.</label>
+    <div class="frow"><button class="btn btn-primary" id="b-sub" type="button">최종 제출</button></div>
+    <div class="status" id="s-sub"></div>
+    <dl class="score" id="sc-sub"></dl>
+  </section>
+</div></main>
+
+<footer><div class="wrap">한경국립대학교 ICT로봇공학전공 · 유윤섭</div></footer>
+<script type="module" src="assets/final.js"></script>
+</body>
+</html>

@@ -60,7 +60,7 @@ export const W = {
     head: "수업 전에 할 일",
     sub: "무엇을 어떻게 확인할지 <b>먼저 정합니다</b>. testbench 는 계획이 있어야 쓸 수 있습니다.",
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "개념 확인", pts: "10점 · 자동채점", widget: "concept",
         blocks: [{ t: "p", html: "한 문항 2점입니다." }] },
       { no: 2, title: "검사 계획", pts: "12점", widget: "textArea",

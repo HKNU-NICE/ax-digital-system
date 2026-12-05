@@ -97,7 +97,7 @@ export const W = {
       askPh: "예) state diagram 의 화살표를 코드의 어느 줄로 옮기는지 헷갈립니다.",
     },
     steps: [
-      { no: "★", title: "강의 슬라이드", widget: "deck" },
+      { no: "★", title: "강의 슬라이드 — LMS", widget: "deck" },
       { no: 1, title: "개념 확인", pts: "15점 · 자동채점", widget: "concept",
         blocks: [{ t: "p", html: "슬라이드를 본 뒤 풀어 보세요. 한 문항 3점입니다." }] },
       { no: 2, title: "bit stream 손으로 따라가 보기", pts: "10점", widget: "predict", blocks: [
