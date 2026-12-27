@@ -140,8 +140,8 @@ assert bad = 0 report "ALU check failed" severity failure;` },
       { no: 2, title: "보드 시연 영상", pts: "10점", widget: "upload",
         up: { id: "video", label: "보드 동작 영상 10~30초 (mp4) 또는 연속 사진", accept: "video/*,image/*", multiple: true },
         blocks: [{ t: "p", html: "KEY 를 눌러 <b>IDLE → LOAD_A → LOAD_B → EXEC → SHOW</b> 한 바퀴가 " +
-          "도는 것이 보이게 찍으세요. 15주차 발표에서 이 영상을 씁니다 — " +
-          "현장에서 보드가 말을 안 들을 때를 대비한 보험이기도 합니다." }] },
+          "도는 것이 보이게 찍으세요. 15주차 시연에서 보드가 말을 안 들을 때 " +
+          "이 영상으로 t0~t7 점수의 70% 까지 인정합니다." }] },
       { no: 3, title: "남은 문제", pts: "5점", widget: "textArea",
         area: { id: "left", ph: "예) 연산 결과를 다시 register 에 쓸 때 가끔 한 clock 늦게 반영된다. 원인은 아직 …" },
         blocks: [{ t: "p", html: "15주차까지 남은 것을 적으세요. 없으면 \"없음\" 과 그 근거를 적습니다." }] },
